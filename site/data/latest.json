@@ -1,16 +1,62 @@
 {
   "schemaVersion": 1,
-  "dataDate": "2026-12-30",
-  "attemptedAt": "2026-12-30T07:29:50.060054Z",
-  "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
+  "dataDate": "2026-12-31",
+  "attemptedAt": "2026-12-31T07:33:47.495000Z",
+  "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
   "status": "partial",
   "notice": "本次有限本地公开采集；未做生产持续验收。手游三维度缺失；AI未成功的条目只保留标题和来源。",
   "news": [
     {
-      "id": "3df46eaeb938620a7a8e59f2",
-      "title": "触乐夜话：霍格沃兹开学了",
-      "originalTitle": "触乐夜话：霍格沃兹开学了",
-      "publishedAt": "2026-12-30T06:01:20Z",
+      "id": "7dabfcc4654747d79c9c676a",
+      "title": "《零境·入侵》已获游戏版号 确认参展第40届广州萤火虫",
+      "originalTitle": "《零境·入侵》已获游戏版号 确认参展第40届广州萤火虫",
+      "publishedAt": "2026-12-31T07:06:22Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "gcores",
+          "name": "机核",
+          "url": "https://www.gcores.com/articles/224256"
+        }
+      ]
+    },
+    {
+      "id": "37c1fd031c9e05c7fe32786a",
+      "title": "只有法国人能写出来这样的故事？！深度解析《光与影：33号远征队》剧情设计 | 玩的核WonderCores",
+      "originalTitle": "只有法国人能写出来这样的故事？！深度解析《光与影：33号远征队》剧情设计 | 玩的核WonderCores",
+      "publishedAt": "2026-12-31T06:00:00Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "gcores",
+          "name": "机核",
+          "url": "https://www.gcores.com/videos/224235"
+        }
+      ]
+    },
+    {
+      "id": "fd34d0938ac2187a30d4dd30",
+      "title": "《和平精英》的2026年收官战，迎来了一群新观众",
+      "originalTitle": "《和平精英》的2026年收官战，迎来了一群新观众",
+      "publishedAt": "2026-12-31T04:05:00Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -25,61 +71,15 @@
         {
           "id": "chuapp",
           "name": "触乐",
-          "url": "https://www.chuapp.com/article/291880.html"
+          "url": "https://www.chuapp.com/article/291884.html"
         }
       ]
     },
     {
-      "id": "3b67db3f0fd03fcd5d7b3696",
-      "title": "还没公测的《他予回声》，是怎样让玩家“爱上男团”的？",
-      "originalTitle": "还没公测的《他予回声》，是怎样让玩家“爱上男团”的？",
-      "publishedAt": "2026-12-30T05:55:00Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "chuapp",
-          "name": "触乐",
-          "url": "https://www.chuapp.com/article/291882.html"
-        }
-      ]
-    },
-    {
-      "id": "7f12563b1435f65d9875ff78",
-      "title": "StarToU ‘Stargazer Test’ begins January 11, 2027",
-      "originalTitle": "StarToU ‘Stargazer Test’ begins January 11, 2027",
-      "publishedAt": "2026-12-30T03:28:35Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "gematsu",
-          "name": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/startou-stargazer-test-begins-january-11-2027"
-        }
-      ]
-    },
-    {
-      "id": "ce602101da029e95358e4835",
-      "title": "《GTA6》演员起诉R星未经许可使用其肖像",
-      "originalTitle": "《GTA6》演员起诉R星未经许可使用其肖像",
-      "publishedAt": "2026-12-30T01:29:56Z",
+      "id": "66d7d0e8c3c4e254992989e3",
+      "title": "游戏媒体会说实话么……",
+      "originalTitle": "游戏媒体会说实话么……",
+      "publishedAt": "2026-12-31T04:00:00Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -94,15 +94,15 @@
         {
           "id": "gcores",
           "name": "机核",
-          "url": "https://www.gcores.com/articles/224180"
+          "url": "https://www.gcores.com/videos/224244"
         }
       ]
     },
     {
-      "id": "4d033bceaf6662d5af95ff61",
-      "title": "《机动战士高达 激战任务2》将于2027年春季前后停服，离线版正在制作中",
-      "originalTitle": "《机动战士高达 激战任务2》将于2027年春季前后停服，离线版正在制作中",
-      "publishedAt": "2026-12-30T01:25:00Z",
+      "id": "ce559529589428d49f521a31",
+      "title": "Steam周销量排行榜:《EA SPORTS FC 27》登顶|2026年12月第4周",
+      "originalTitle": "Steam周销量排行榜:《EA SPORTS FC 27》登顶|2026年12月第4周",
+      "publishedAt": "2026-12-31T01:20:00Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -117,15 +117,15 @@
         {
           "id": "gcores",
           "name": "机核",
-          "url": "https://www.gcores.com/articles/224129"
+          "url": "https://www.gcores.com/articles/224175"
         }
       ]
     },
     {
-      "id": "c57719531306e5edfb0027f7",
-      "title": "任天堂公布日本2026年NS2及NS游戏下载榜，《宝可梦 Pokopia》登顶NS2榜单",
-      "originalTitle": "任天堂公布日本2026年NS2及NS游戏下载榜，《宝可梦 Pokopia》登顶NS2榜单",
-      "publishedAt": "2026-12-30T01:15:00Z",
+      "id": "487b7942e04f4029d9f144bb",
+      "title": "《超级变色龙》2026年度销量超2200万，开发者正在开发新对战游戏",
+      "originalTitle": "《超级变色龙》2026年度销量超2200万，开发者正在开发新对战游戏",
+      "publishedAt": "2026-12-31T01:15:00Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -140,15 +140,15 @@
         {
           "id": "gcores",
           "name": "机核",
-          "url": "https://www.gcores.com/articles/224156"
+          "url": "https://www.gcores.com/articles/224206"
         }
       ]
     },
     {
-      "id": "756309ee2115dcdfafb689e0",
-      "title": "2026年Steam新作首次突破3万款，约为去年的1.6倍",
-      "originalTitle": "2026年Steam新作首次突破3万款，约为去年的1.6倍",
-      "publishedAt": "2026-12-30T01:05:00Z",
+      "id": "68d8f2e7f9823d7fc7b3ebd8",
+      "title": "《影之刃零》评测数居Steam年度“好评如潮”新作之首",
+      "originalTitle": "《影之刃零》评测数居Steam年度“好评如潮”新作之首",
+      "publishedAt": "2026-12-31T01:08:00Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -163,61 +163,15 @@
         {
           "id": "gcores",
           "name": "机核",
-          "url": "https://www.gcores.com/articles/224155"
-        }
-      ]
-    },
-    {
-      "id": "9b36386ebe32c278869a7616",
-      "title": "「机品 LIVE #1」《叫魂》试玩：近期值得关注的国产恐怖佳作",
-      "originalTitle": "「机品 LIVE #1」《叫魂》试玩：近期值得关注的国产恐怖佳作",
-      "publishedAt": "2026-12-30T01:00:00Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "gcores",
-          "name": "机核",
-          "url": "https://www.gcores.com/videos/224178"
-        }
-      ]
-    },
-    {
-      "id": "7a6db7cb87b13329b4c82d8a",
-      "title": "用“人体炼成”复活亡妹的养成游戏《Hollow Heart》正式公布，预计2027年登陆Steam",
-      "originalTitle": "用“人体炼成”复活亡妹的养成游戏《Hollow Heart》正式公布，预计2027年登陆Steam",
-      "publishedAt": "2026-12-30T00:50:00Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "gcores",
-          "name": "机核",
-          "url": "https://www.gcores.com/articles/224115"
+          "url": "https://www.gcores.com/articles/224195"
         }
       ]
     },
     {
       "id": "384e1500ffd30313f689e084",
-      "title": "【《岛屿生存者》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-      "originalTitle": "【《岛屿生存者》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-      "publishedAt": "2026-12-30T00:45:00Z",
+      "title": "【《蟹蟹寻宝奇遇》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
+      "originalTitle": "【《蟹蟹寻宝奇遇》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
+      "publishedAt": "2026-12-31T00:45:00Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -237,33 +191,10 @@
       ]
     },
     {
-      "id": "c9a0d709d542b675774c7c9a",
-      "title": "Fields Of Mistria Bravely Asks “What If Everyone In Town Were Hot?”",
-      "originalTitle": "Fields Of Mistria Bravely Asks “What If Everyone In Town Were Hot?”",
-      "publishedAt": "2026-12-29T21:00:00Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "gamespot",
-          "name": "GameSpot",
-          "url": "https://www.gamespot.com/articles/fields-of-mistria-bravely-asks-what-if-everyone-in-town-were-hot/"
-        }
-      ]
-    },
-    {
-      "id": "711b968c34fe110e6faa62d8",
-      "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
-      "originalTitle": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
-      "publishedAt": "2026-12-29T20:06:31Z",
+      "id": "4c353cc0864fc772e5518493",
+      "title": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
+      "originalTitle": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
+      "publishedAt": "2026-12-30T22:47:54Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -278,15 +209,84 @@
         {
           "id": "polygon",
           "name": "Polygon",
-          "url": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/"
+          "url": "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/"
         }
       ]
     },
     {
-      "id": "fa5bbcfc8a02cfadec766f87",
-      "title": "Pokémon Go 'New Year's 2027' event and Timed Research guide",
-      "originalTitle": "Pokémon Go 'New Year's 2027' event and Timed Research guide",
-      "publishedAt": "2026-12-29T18:58:43Z",
+      "id": "eaca3f7dac3c9b5f17024ab7",
+      "title": "The Baseus 20,000mAh 45W Power Bank With Dual USB-C Cables Drops to $20.99 After Coupon",
+      "originalTitle": "The Baseus 20,000mAh 45W Power Bank With Dual USB-C Cables Drops to $20.99 After Coupon",
+      "publishedAt": "2026-12-30T22:00:00Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "ign",
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/baseus-20000mah-45w-power-bank-deal-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "0a6d374393537aa32dc0a4d5",
+      "title": "GTA 6 Somehow Reminded Me Of Nintendo’s Weirdest 2026 Game",
+      "originalTitle": "GTA 6 Somehow Reminded Me Of Nintendo’s Weirdest 2026 Game",
+      "publishedAt": "2026-12-30T22:00:00Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "gamespot",
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-somehow-reminded-me-of-nintendos-weirdest-2026-game/"
+        }
+      ]
+    },
+    {
+      "id": "61cd96f7af19b7ae81c812e0",
+      "title": "Save 43% Off a Sonos Pro-Ject T1 Evo Phono Turntable",
+      "originalTitle": "Save 43% Off a Sonos Pro-Ject T1 Evo Phono Turntable",
+      "publishedAt": "2026-12-30T21:35:00Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "ign",
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/sonos-pro-ject-t1-evo-phono-turntable-deal-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "6a799eeb4fc8782811f89c25",
+      "title": "Every Delisted Game in 2026",
+      "originalTitle": "Every Delisted Game in 2026",
+      "publishedAt": "2026-12-30T19:00:21Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -301,15 +301,15 @@
         {
           "id": "polygon",
           "name": "Polygon",
-          "url": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/"
+          "url": "https://www.polygon.com/all-delisted-games-2026/"
         }
       ]
     },
     {
-      "id": "822e19f0b792279716392e81",
-      "title": "The HyperX OMEN AMD Ryzen 9 8940HX RTX 5070 Gaming Laptop Drops to $1,450 After a $940 Discount",
-      "originalTitle": "The HyperX OMEN AMD Ryzen 9 8940HX RTX 5070 Gaming Laptop Drops to $1,450 After a $940 Discount",
-      "publishedAt": "2026-12-29T18:55:00Z",
+      "id": "c8a550ca6d1849c292be9c0b",
+      "title": "First PlayStation Plus Games for 2027 Confirmed",
+      "originalTitle": "First PlayStation Plus Games for 2027 Confirmed",
+      "publishedAt": "2026-12-30T18:22:09Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -324,15 +324,15 @@
         {
           "id": "ign",
           "name": "IGN",
-          "url": "https://www.ign.com/articles/hp-hyperx-omen-rtx-5070-gaming-laptop-deal-december-2026"
+          "url": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed"
         }
       ]
     },
     {
-      "id": "164917c8a4ec17b6cf467c5f",
-      "title": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
-      "originalTitle": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
-      "publishedAt": "2026-12-29T17:47:27Z",
+      "id": "aa7e4121de6e9d0733f2cddd",
+      "title": "The 'Pokémon' Card Valentine's Day Situation Is Totally Out Of Control",
+      "originalTitle": "The 'Pokémon' Card Valentine's Day Situation Is Totally Out Of Control",
+      "publishedAt": "2026-12-30T18:07:48Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -345,155 +345,17 @@
       },
       "sources": [
         {
-          "id": "ign",
-          "name": "IGN",
-          "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down"
+          "id": "polygon",
+          "name": "Polygon",
+          "url": "https://www.polygon.com/pokemon-valentines-day-tcg-price-release-mew-card-real-fake-holofoil/"
         }
       ]
     },
     {
-      "id": "9e696ee7d32c00d4a7d7cbe2",
-      "title": "Nothing In 2026 Compared To Getting Lost In Control Resonant’s Sinkhole",
-      "originalTitle": "Nothing In 2026 Compared To Getting Lost In Control Resonant’s Sinkhole",
-      "publishedAt": "2026-12-29T17:00:00Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "gamespot",
-          "name": "GameSpot",
-          "url": "https://www.gamespot.com/articles/nothing-in-2026-compared-to-getting-lost-in-control-resonants-sinkhole/"
-        }
-      ]
-    },
-    {
-      "id": "f8a4f83c813893dbc47b1b35",
-      "title": "Edwin's most anticipated PC games for 2027",
-      "originalTitle": "Edwin's most anticipated PC games for 2027",
-      "publishedAt": "2026-12-29T17:00:00Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "rps",
-          "name": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027"
-        }
-      ]
-    },
-    {
-      "id": "745610a9386a224f385fa951",
-      "title": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
-      "originalTitle": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
-      "publishedAt": "2026-12-29T16:55:07Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "ign",
-          "name": "IGN",
-          "url": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash"
-        }
-      ]
-    },
-    {
-      "id": "139186378ca9d7e969f984bc",
-      "title": "Today’s Top Deals: Apple Watch Series 12, Thrustmaster T248 X Racing Wheel, and MTG x Marvel Collector’s Commander Decks",
-      "originalTitle": "Today’s Top Deals: Apple Watch Series 12, Thrustmaster T248 X Racing Wheel, and MTG x Marvel Collector’s Commander Decks",
-      "publishedAt": "2026-12-29T16:25:00Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "ign",
-          "name": "IGN",
-          "url": "https://www.ign.com/articles/best-deals-for-december-29-2026"
-        }
-      ]
-    },
-    {
-      "id": "932e144884ead6137c5ffd19",
-      "title": "The Catchiest Gaming Songs Of 2026",
-      "originalTitle": "The Catchiest Gaming Songs Of 2026",
-      "publishedAt": "2026-12-29T16:00:00Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "gamespot",
-          "name": "GameSpot",
-          "url": "https://www.gamespot.com/videos/the-catchiest-gaming-songs-of-2026/"
-        }
-      ]
-    },
-    {
-      "id": "ae26f6b2b6edd48fbb07b526",
-      "title": "The RPS Selection Box: James' bonus games of the year 2026",
-      "originalTitle": "The RPS Selection Box: James' bonus games of the year 2026",
-      "publishedAt": "2026-12-29T16:00:00Z",
-      "platforms": [],
-      "markets": [],
-      "games": [],
-      "categories": [],
-      "summary": null,
-      "insight": null,
-      "processing": {
-        "status": "unavailable",
-        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
-      },
-      "sources": [
-        {
-          "id": "rps",
-          "name": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026"
-        }
-      ]
-    },
-    {
-      "id": "d222c6875b3ae8ad38c8ad9a",
-      "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
-      "originalTitle": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
-      "publishedAt": "2026-12-29T15:52:10Z",
+      "id": "7ea3fa60957005e4dc50d1ca",
+      "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "originalTitle": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "publishedAt": "2026-12-30T17:12:50Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -508,15 +370,61 @@
         {
           "id": "eurogamer",
           "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
+          "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027"
         }
       ]
     },
     {
-      "id": "a66e4489a2c542778e90749f",
-      "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
-      "originalTitle": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
-      "publishedAt": "2026-12-29T15:20:13Z",
+      "id": "00b7b2ac81adba873bc65038",
+      "title": "Star Wars: Galactic Racer’s Trash Talk Makes You Truly Hate Your Opponents",
+      "originalTitle": "Star Wars: Galactic Racer’s Trash Talk Makes You Truly Hate Your Opponents",
+      "publishedAt": "2026-12-30T17:00:00Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "gamespot",
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/star-wars-galactic-racers-trash-talk-makes-you-truly-hate-your-opponents/"
+        }
+      ]
+    },
+    {
+      "id": "5edc58d56c58f8cad3cf0f35",
+      "title": "Mark's most anticipated PC games for 2027",
+      "originalTitle": "Mark's most anticipated PC games for 2027",
+      "publishedAt": "2026-12-30T17:00:00Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "rps",
+          "name": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027"
+        }
+      ]
+    },
+    {
+      "id": "15bf6fbea62422d3d21eec47",
+      "title": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+      "originalTitle": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+      "publishedAt": "2026-12-30T16:46:39Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -531,15 +439,15 @@
         {
           "id": "ign",
           "name": "IGN",
-          "url": "https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar"
+          "url": "https://www.ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs"
         }
       ]
     },
     {
-      "id": "f3b21655ea77cc3f3fe836e2",
-      "title": "Warhammer 40,000: Dark Heresy delayed to February 25, 2027",
-      "originalTitle": "Warhammer 40,000: Dark Heresy delayed to February 25, 2027",
-      "publishedAt": "2026-12-29T15:10:46Z",
+      "id": "2774c1db461a8e8818d3947b",
+      "title": "PlayStation Plus Monthly Games lineup for January 2027 announced",
+      "originalTitle": "PlayStation Plus Monthly Games lineup for January 2027 announced",
+      "publishedAt": "2026-12-30T16:42:10Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -554,15 +462,15 @@
         {
           "id": "gematsu",
           "name": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027"
+          "url": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced"
         }
       ]
     },
     {
-      "id": "65531e95d4713d483d68cd67",
-      "title": "我们的年度游戏2026",
-      "originalTitle": "我们的年度游戏2026",
-      "publishedAt": "2026-12-29T15:00:00Z",
+      "id": "946e9ee6e5101aee69f24560",
+      "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
+      "originalTitle": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
+      "publishedAt": "2026-12-30T16:30:05Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -575,17 +483,63 @@
       },
       "sources": [
         {
-          "id": "gcores",
-          "name": "机核",
-          "url": "https://www.gcores.com/radios/224005"
+          "id": "playstation",
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
         }
       ]
     },
     {
-      "id": "c3c7db9aeb7c1423b644bff4",
-      "title": "Ghost Of Tsushima Is So Good I Got A Tattoo Of It, And Now It’s Cheaper Than Ever",
-      "originalTitle": "Ghost Of Tsushima Is So Good I Got A Tattoo Of It, And Now It’s Cheaper Than Ever",
-      "publishedAt": "2026-12-29T14:32:08Z",
+      "id": "458002ba28c806fbaf158092",
+      "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "originalTitle": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "publishedAt": "2026-12-30T16:14:20Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "eurogamer",
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data"
+        }
+      ]
+    },
+    {
+      "id": "0c4e1e46710f335e8e0a09ab",
+      "title": "Today’s Top Deals: SCUF Envision Pro v2 Controller, Samsung 27\" 5K Dual Mode Gaming Monitor, and 50% Off Hardcover Books",
+      "originalTitle": "Today’s Top Deals: SCUF Envision Pro v2 Controller, Samsung 27\" 5K Dual Mode Gaming Monitor, and 50% Off Hardcover Books",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "ign",
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/best-deals-for-december-30-2026"
+        }
+      ]
+    },
+    {
+      "id": "e7313730225c848fa07073b0",
+      "title": "The Most Dateable Gaming Characters In 2026",
+      "originalTitle": "The Most Dateable Gaming Characters In 2026",
+      "publishedAt": "2026-12-30T16:00:00Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -600,15 +554,38 @@
         {
           "id": "gamespot",
           "name": "GameSpot",
-          "url": "https://www.gamespot.com/articles/ghost-of-tsushima-is-so-good-i-got-a-tattoo-of-it-and-now-its-cheaper-than-ever/"
+          "url": "https://www.gamespot.com/videos/the-most-dateable-gaming-characters-in-2026/"
         }
       ]
     },
     {
-      "id": "8e6867900d5129acb63691c8",
-      "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-      "originalTitle": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-      "publishedAt": "2026-12-29T14:30:30Z",
+      "id": "50647f932246cc0766cd1bb8",
+      "title": "The RPS Selection Box: Jeremy's bonus games of the year 2026",
+      "originalTitle": "The RPS Selection Box: Jeremy's bonus games of the year 2026",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "rps",
+          "name": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026"
+        }
+      ]
+    },
+    {
+      "id": "d5151ffff2173749a13a9cdc",
+      "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "originalTitle": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "publishedAt": "2026-12-30T15:01:40Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -623,15 +600,15 @@
         {
           "id": "eurogamer",
           "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
+          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers"
         }
       ]
     },
     {
-      "id": "a275a0d12ce39327684cda75",
-      "title": "AI时代下，UGC从业者在期待“绿洲”的第二次爆发",
-      "originalTitle": "AI时代下，UGC从业者在期待“绿洲”的第二次爆发",
-      "publishedAt": "2026-12-29T11:45:00Z",
+      "id": "d996f232c0c5e40980e357ef",
+      "title": "Resident Evil Has Ruled Horror Gaming for 30 Years by Always Being Ahead of the Curve",
+      "originalTitle": "Resident Evil Has Ruled Horror Gaming for 30 Years by Always Being Ahead of the Curve",
+      "publishedAt": "2026-12-30T15:00:00Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -644,17 +621,17 @@
       },
       "sources": [
         {
-          "id": "chuapp",
-          "name": "触乐",
-          "url": "https://www.chuapp.com/article/291879.html"
+          "id": "ign",
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/resident-evil-has-ruled-horror-gaming-for-30-years-by-always-being-ahead-of-the-curve"
         }
       ]
     },
     {
-      "id": "83823c1e993b42b0a3e30bfc",
-      "title": "My favourite moment of the year was the worst part of GTA 6",
-      "originalTitle": "My favourite moment of the year was the worst part of GTA 6",
-      "publishedAt": "2026-12-29T10:00:00Z",
+      "id": "33bcdaa287c221e242d0d231",
+      "title": "Zenless Zone Zero version 3.5 update ‘In Our Times’ launches January 13, 2027",
+      "originalTitle": "Zenless Zone Zero version 3.5 update ‘In Our Times’ launches January 13, 2027",
+      "publishedAt": "2026-12-30T14:41:55Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -667,17 +644,17 @@
       },
       "sources": [
         {
-          "id": "eurogamer",
-          "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-best-of-2026"
+          "id": "gematsu",
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027"
         }
       ]
     },
     {
-      "id": "27659f880667639a41d4ffc8",
-      "title": "《原子之心：The CUBE》首支实机公布，Mundfish联合创始人谈《原子之心》的视觉特色",
-      "originalTitle": "《原子之心：The CUBE》首支实机公布，Mundfish联合创始人谈《原子之心》的视觉特色",
-      "publishedAt": "2026-12-29T10:00:00Z",
+      "id": "906a7b4268b5d6e03ea58aaf",
+      "title": "“神鹰”振翅之前，中国的孩子们都在玩什么游戏？| 中国单机游戏30年 Vol.01",
+      "originalTitle": "“神鹰”振翅之前，中国的孩子们都在玩什么游戏？| 中国单机游戏30年 Vol.01",
+      "publishedAt": "2026-12-30T13:00:00Z",
       "platforms": [],
       "markets": [],
       "games": [],
@@ -692,7 +669,30 @@
         {
           "id": "gcores",
           "name": "机核",
-          "url": "https://www.gcores.com/videos/224163"
+          "url": "https://www.gcores.com/radios/221877"
+        }
+      ]
+    },
+    {
+      "id": "e4f1971c694e10bf487305fb",
+      "title": "米哈游《雨之城》过审：2026年12月份网络游戏审批信息公布",
+      "originalTitle": "米哈游《雨之城》过审：2026年12月份网络游戏审批信息公布",
+      "publishedAt": "2026-12-30T11:20:21Z",
+      "platforms": [],
+      "markets": [],
+      "games": [],
+      "categories": [],
+      "summary": null,
+      "insight": null,
+      "processing": {
+        "status": "unavailable",
+        "reason": "内容服务未返回该项、预算拒绝或输出校验失败；不发布模型文本"
+      },
+      "sources": [
+        {
+          "id": "gcores",
+          "name": "机核",
+          "url": "https://www.gcores.com/articles/224214"
         }
       ]
     }
@@ -713,7 +713,7 @@
       "unit": "人（同时在线）",
       "period": "采集时刻",
       "methodologyVersion": "steam-html-popularity-v1",
-      "observedAt": "2026-12-30T07:29:50.060054Z",
+      "observedAt": "2026-12-31T07:33:47.495000Z",
       "status": "ok",
       "reason": "本次本机解析有效app行；最多20项，不表示持续生产可用",
       "items": [
@@ -721,221 +721,221 @@
           "gameId": "steam:730",
           "name": "Counter-Strike 2",
           "rank": 1,
-          "value": 658048,
+          "value": 629715,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/730/",
           "previousRank": 1,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:570",
           "name": "Dota 2",
           "rank": 2,
-          "value": 424479,
+          "value": 422938,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/570/",
           "previousRank": 2,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:578080",
           "name": "PUBG: BATTLEGROUNDS",
           "rank": 3,
-          "value": 376031,
+          "value": 363412,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/578080/",
           "previousRank": 3,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:2694490",
           "name": "Path of Exile 2",
           "rank": 4,
-          "value": 249280,
+          "value": 255233,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/2694490/",
           "previousRank": 4,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:3419430",
           "name": "Bongo Cat",
           "rank": 5,
-          "value": 144781,
+          "value": 137778,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/3419430/",
           "previousRank": 5,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:4262460",
           "name": "ROB RUN",
           "rank": 6,
-          "value": 140431,
+          "value": 135383,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/4262460/",
           "previousRank": 6,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:1422450",
           "name": "Deadlock",
           "rank": 7,
-          "value": 122722,
+          "value": 127906,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/1422450/",
           "previousRank": 7,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
-        },
-        {
-          "gameId": "steam:440",
-          "name": "Team Fortress 2",
-          "rank": 8,
-          "value": 103970,
-          "reviewCount": null,
-          "url": "https://store.steampowered.com/app/440/",
-          "previousRank": 8,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:1172470",
           "name": "Apex Legends™",
-          "rank": 9,
-          "value": 94052,
+          "rank": 8,
+          "value": 96557,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/1172470/",
           "previousRank": 9,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "rankChange": 1,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
-          "gameId": "steam:1782210",
-          "name": "Crab Game",
-          "rank": 10,
-          "value": 84383,
+          "gameId": "steam:440",
+          "name": "Team Fortress 2",
+          "rank": 9,
+          "value": 92930,
           "reviewCount": null,
-          "url": "https://store.steampowered.com/app/1782210/",
-          "previousRank": 10,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "url": "https://store.steampowered.com/app/440/",
+          "previousRank": 8,
+          "rankChange": -1,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:431960",
           "name": "Wallpaper Engine",
-          "rank": 11,
-          "value": 79742,
+          "rank": 10,
+          "value": 82239,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/431960/",
           "previousRank": 11,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "rankChange": 1,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:2868840",
           "name": "Slay the Spire 2",
-          "rank": 12,
-          "value": 76141,
+          "rank": 11,
+          "value": 80531,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/2868840/",
           "previousRank": 12,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "rankChange": 1,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
-          "gameId": "steam:5734740",
-          "name": "ALL PASSENGERS BUCKLE UP Demo",
+          "gameId": "steam:1973530",
+          "name": "Limbus Company",
+          "rank": 12,
+          "value": 66435,
+          "reviewCount": null,
+          "url": "https://store.steampowered.com/app/1973530/",
+          "previousRank": null,
+          "rankChange": null,
+          "baselineAt": null
+        },
+        {
+          "gameId": "steam:1782210",
+          "name": "Crab Game",
           "rank": 13,
-          "value": 69603,
+          "value": 60207,
           "reviewCount": null,
-          "url": "https://store.steampowered.com/app/5734740/",
-          "previousRank": 13,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
-        },
-        {
-          "gameId": "steam:252490",
-          "name": "Rust",
-          "rank": 14,
-          "value": 61880,
-          "reviewCount": null,
-          "url": "https://store.steampowered.com/app/252490/",
-          "previousRank": 14,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
-        },
-        {
-          "gameId": "steam:3678970",
-          "name": "TBH: Task Bar Hero",
-          "rank": 15,
-          "value": 60765,
-          "reviewCount": null,
-          "url": "https://store.steampowered.com/app/3678970/",
-          "previousRank": 15,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
-        },
-        {
-          "gameId": "steam:413150",
-          "name": "Stardew Valley",
-          "rank": 16,
-          "value": 58594,
-          "reviewCount": null,
-          "url": "https://store.steampowered.com/app/413150/",
-          "previousRank": 16,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "url": "https://store.steampowered.com/app/1782210/",
+          "previousRank": 10,
+          "rankChange": -3,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:359550",
           "name": "Tom Clancy's Rainbow Six Siege",
-          "rank": 17,
-          "value": 56785,
+          "rank": 14,
+          "value": 59762,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/359550/",
           "previousRank": 17,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "rankChange": 3,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
-          "gameId": "steam:438100",
-          "name": "VRChat",
-          "rank": 18,
-          "value": 54120,
+          "gameId": "steam:5734740",
+          "name": "ALL PASSENGERS BUCKLE UP Demo",
+          "rank": 15,
+          "value": 59428,
           "reviewCount": null,
-          "url": "https://store.steampowered.com/app/438100/",
-          "previousRank": 18,
-          "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "url": "https://store.steampowered.com/app/5734740/",
+          "previousRank": 13,
+          "rankChange": -2,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
+        },
+        {
+          "gameId": "steam:252490",
+          "name": "Rust",
+          "rank": 16,
+          "value": 57700,
+          "reviewCount": null,
+          "url": "https://store.steampowered.com/app/252490/",
+          "previousRank": 14,
+          "rankChange": -2,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:2767030",
           "name": "Marvel Rivals",
-          "rank": 19,
-          "value": 53446,
+          "rank": 17,
+          "value": 57215,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/2767030/",
-          "previousRank": 20,
-          "rankChange": 1,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "previousRank": 19,
+          "rankChange": 2,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
-          "gameId": "steam:230410",
-          "name": "Warframe",
-          "rank": 20,
-          "value": 50914,
+          "gameId": "steam:413150",
+          "name": "Stardew Valley",
+          "rank": 18,
+          "value": 56925,
           "reviewCount": null,
-          "url": "https://store.steampowered.com/app/230410/",
-          "previousRank": 19,
+          "url": "https://store.steampowered.com/app/413150/",
+          "previousRank": 16,
+          "rankChange": -2,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
+        },
+        {
+          "gameId": "steam:438100",
+          "name": "VRChat",
+          "rank": 19,
+          "value": 56680,
+          "reviewCount": null,
+          "url": "https://store.steampowered.com/app/438100/",
+          "previousRank": 18,
           "rankChange": -1,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
+        },
+        {
+          "gameId": "steam:1938090",
+          "name": "Call of Duty®",
+          "rank": 20,
+          "value": 53914,
+          "reviewCount": null,
+          "url": "https://store.steampowered.com/app/1938090/",
+          "previousRank": null,
+          "rankChange": null,
+          "baselineAt": null
         }
       ],
       "dataType": "platform_rank"
@@ -955,7 +955,7 @@
       "unit": "名次（金额/份数未披露）",
       "period": "平台实时收入排名，精确计算窗口未确认",
       "methodologyVersion": "steam-html-commercial-v1",
-      "observedAt": "2026-12-30T07:29:50.060054Z",
+      "observedAt": "2026-12-31T07:33:47.495000Z",
       "status": "ok",
       "reason": "本次本机解析有效app行；最多20项，不表示持续生产可用",
       "items": [
@@ -968,7 +968,7 @@
           "url": "https://store.steampowered.com/app/730/",
           "previousRank": 1,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:2694490",
@@ -979,7 +979,7 @@
           "url": "https://store.steampowered.com/app/2694490/",
           "previousRank": 2,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:570",
@@ -990,29 +990,29 @@
           "url": "https://store.steampowered.com/app/570/",
           "previousRank": 3,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
-        },
-        {
-          "gameId": "steam:4262460",
-          "name": "ROB RUN",
-          "rank": 4,
-          "value": null,
-          "reviewCount": null,
-          "url": "https://store.steampowered.com/app/4262460/",
-          "previousRank": 7,
-          "rankChange": 3,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:2767030",
           "name": "Marvel Rivals",
-          "rank": 5,
+          "rank": 4,
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/2767030/",
-          "previousRank": 6,
+          "previousRank": 5,
           "rankChange": 1,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
+        },
+        {
+          "gameId": "steam:4262460",
+          "name": "ROB RUN",
+          "rank": 5,
+          "value": null,
+          "reviewCount": null,
+          "url": "https://store.steampowered.com/app/4262460/",
+          "previousRank": 4,
+          "rankChange": -1,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:1172470",
@@ -1021,9 +1021,9 @@
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/1172470/",
-          "previousRank": 5,
-          "rankChange": -1,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "previousRank": 6,
+          "rankChange": 0,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:3393110",
@@ -1032,9 +1032,9 @@
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/3393110/",
-          "previousRank": 11,
-          "rankChange": 4,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "previousRank": 7,
+          "rankChange": 0,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:4080220",
@@ -1043,9 +1043,9 @@
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/4080220/",
-          "previousRank": 4,
-          "rankChange": -4,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "previousRank": 8,
+          "rankChange": 0,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:3932890",
@@ -1056,7 +1056,7 @@
           "url": "https://store.steampowered.com/app/3932890/",
           "previousRank": 9,
           "rankChange": 0,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:1245620",
@@ -1065,64 +1065,64 @@
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/1245620/",
-          "previousRank": 8,
-          "rankChange": -2,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
-        },
-        {
-          "gameId": "steam:236390",
-          "name": "War Thunder",
-          "rank": 11,
-          "value": null,
-          "reviewCount": null,
-          "url": "https://store.steampowered.com/app/236390/",
           "previousRank": 10,
-          "rankChange": -1,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
-        },
-        {
-          "gameId": "steam:4435490",
-          "name": "Call of Duty®: Modern Warfare® 4",
-          "rank": 12,
-          "value": null,
-          "reviewCount": null,
-          "url": "https://store.steampowered.com/app/4435490/",
-          "previousRank": 13,
-          "rankChange": 1,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "rankChange": 0,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:578080",
           "name": "PUBG: BATTLEGROUNDS",
-          "rank": 13,
+          "rank": 11,
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/578080/",
-          "previousRank": 15,
+          "previousRank": 13,
           "rankChange": 2,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
+        },
+        {
+          "gameId": "steam:236390",
+          "name": "War Thunder",
+          "rank": 12,
+          "value": null,
+          "reviewCount": null,
+          "url": "https://store.steampowered.com/app/236390/",
+          "previousRank": 11,
+          "rankChange": -1,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:230410",
           "name": "Warframe",
-          "rank": 14,
+          "rank": 13,
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/230410/",
-          "previousRank": 16,
-          "rankChange": 2,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "previousRank": 14,
+          "rankChange": 1,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:1091500",
           "name": "Cyberpunk 2077",
-          "rank": 15,
+          "rank": 14,
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/1091500/",
+          "previousRank": 15,
+          "rankChange": 1,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
+        },
+        {
+          "gameId": "steam:4435490",
+          "name": "Call of Duty®: Modern Warfare® 4",
+          "rank": 15,
+          "value": null,
+          "reviewCount": null,
+          "url": "https://store.steampowered.com/app/4435490/",
           "previousRank": 12,
           "rankChange": -3,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:1086940",
@@ -1131,42 +1131,42 @@
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/1086940/",
-          "previousRank": 14,
-          "rankChange": -2,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
-        },
-        {
-          "gameId": "steam:359550",
-          "name": "Tom Clancy's Rainbow Six Siege",
-          "rank": 17,
-          "value": null,
-          "reviewCount": null,
-          "url": "https://store.steampowered.com/app/359550/",
-          "previousRank": 18,
-          "rankChange": 1,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
-        },
-        {
-          "gameId": "steam:1203220",
-          "name": "NARAKA: BLADEPOINT",
-          "rank": 18,
-          "value": null,
-          "reviewCount": null,
-          "url": "https://store.steampowered.com/app/1203220/",
-          "previousRank": null,
-          "rankChange": null,
-          "baselineAt": null
+          "previousRank": 16,
+          "rankChange": 0,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         },
         {
           "gameId": "steam:1174180",
           "name": "Red Dead Redemption 2",
-          "rank": 19,
+          "rank": 17,
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/1174180/",
+          "previousRank": 19,
+          "rankChange": 2,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
+        },
+        {
+          "gameId": "steam:359550",
+          "name": "Tom Clancy's Rainbow Six Siege",
+          "rank": 18,
+          "value": null,
+          "reviewCount": null,
+          "url": "https://store.steampowered.com/app/359550/",
           "previousRank": 17,
-          "rankChange": -2,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "rankChange": -1,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
+        },
+        {
+          "gameId": "steam:2483190",
+          "name": "Forza Horizon 6",
+          "rank": 19,
+          "value": null,
+          "reviewCount": null,
+          "url": "https://store.steampowered.com/app/2483190/",
+          "previousRank": null,
+          "rankChange": null,
+          "baselineAt": null
         },
         {
           "gameId": "steam:381210",
@@ -1175,9 +1175,9 @@
           "value": null,
           "reviewCount": null,
           "url": "https://store.steampowered.com/app/381210/",
-          "previousRank": 19,
-          "rankChange": -1,
-          "baselineAt": "2026-12-29T07:49:20.493759Z"
+          "previousRank": 20,
+          "rankChange": 0,
+          "baselineAt": "2026-12-30T07:29:50.060054Z"
         }
       ],
       "dataType": "platform_rank"
@@ -1570,12 +1570,12 @@
   ],
   "movements": [
     {
-      "id": "5f77a5609379733d9b031628",
-      "gameId": "steam:3393110",
-      "name": "AION 2",
+      "id": "ccce09cf6b978f9cab4a4559",
+      "gameId": "steam:359550",
+      "name": "Tom Clancy's Rainbow Six Siege",
       "platform": "pc",
-      "reason": "对比上次同来源同口径快照 2026-12-29T07:49:20.493759Z，Steam 全球畅销（收入排名）上升4名；不是日涨幅",
-      "observedAt": "2026-12-30T07:29:50.060054Z",
+      "reason": "对比上次同来源同口径快照 2026-12-30T07:29:50.060054Z，Steam 采集时在线人数上升3名；不是日涨幅",
+      "observedAt": "2026-12-31T07:33:47.495000Z",
       "positive": [],
       "negative": [],
       "events": [],
@@ -1593,17 +1593,17 @@
         {
           "id": "steam",
           "name": "Steam",
-          "url": "https://store.steampowered.com/charts/topselling/global"
+          "url": "https://store.steampowered.com/charts/mostplayed"
         }
       ]
     },
     {
-      "id": "00bdddf8ebe626180982cd2d",
-      "gameId": "steam:4262460",
-      "name": "ROB RUN",
+      "id": "aa771debb2c65267140fc0df",
+      "gameId": "steam:578080",
+      "name": "PUBG: BATTLEGROUNDS",
       "platform": "pc",
-      "reason": "对比上次同来源同口径快照 2026-12-29T07:49:20.493759Z，Steam 全球畅销（收入排名）上升3名；不是日涨幅",
-      "observedAt": "2026-12-30T07:29:50.060054Z",
+      "reason": "对比上次同来源同口径快照 2026-12-30T07:29:50.060054Z，Steam 全球畅销（收入排名）上升2名；不是日涨幅",
+      "observedAt": "2026-12-31T07:33:47.495000Z",
       "positive": [],
       "negative": [],
       "events": [],
@@ -1665,8 +1665,8 @@
       "method": "rss",
       "url": "https://feeds.ign.com/ign/all",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
       "reason": "本次本机取得有效字段；不代表持续生产可用；20条有效日期订阅，24小时内20条（主题筛选前）",
       "count": 20
     },
@@ -1687,8 +1687,8 @@
       "method": "rss",
       "url": "https://www.gamespot.com/feeds/mashup/",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
       "reason": "本次本机取得有效字段；不代表持续生产可用；15条有效日期订阅，24小时内5条（主题筛选前）",
       "count": 15
     },
@@ -1698,8 +1698,8 @@
       "method": "rss",
       "url": "https://www.polygon.com/rss/index.xml",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
       "reason": "本次本机取得有效字段；不代表持续生产可用；10条有效日期订阅，24小时内10条（主题筛选前）",
       "count": 10
     },
@@ -1709,8 +1709,8 @@
       "method": "rss",
       "url": "https://eurogamer.net/feed",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
       "reason": "本次本机取得有效字段；不代表持续生产可用；100条有效日期订阅，24小时内4条（主题筛选前）",
       "count": 100
     },
@@ -1720,8 +1720,8 @@
       "method": "rss",
       "url": "https://www.rockpapershotgun.com/feed",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
       "reason": "本次本机取得有效字段；不代表持续生产可用；100条有效日期订阅，24小时内3条（主题筛选前）",
       "count": 100
     },
@@ -1731,8 +1731,8 @@
       "method": "rss",
       "url": "https://vg247.com/feed",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
       "reason": "本次本机取得有效字段；不代表持续生产可用；100条有效日期订阅，24小时内0条（主题筛选前）",
       "count": 100
     },
@@ -1742,9 +1742,9 @@
       "method": "rss",
       "url": "https://gematsu.com/feed",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
-      "reason": "本次本机取得有效字段；不代表持续生产可用；20条有效日期订阅，24小时内4条（主题筛选前）",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
+      "reason": "本次本机取得有效字段；不代表持续生产可用；20条有效日期订阅，24小时内3条（主题筛选前）",
       "count": 20
     },
     {
@@ -1753,9 +1753,9 @@
       "method": "rss",
       "url": "https://blog.playstation.com/feed",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
-      "reason": "本次本机取得有效字段；不代表持续生产可用；10条有效日期订阅，24小时内0条（主题筛选前）",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
+      "reason": "本次本机取得有效字段；不代表持续生产可用；10条有效日期订阅，24小时内1条（主题筛选前）",
       "count": 10
     },
     {
@@ -1764,9 +1764,9 @@
       "method": "rss",
       "url": "https://www.gcores.com/rss",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
-      "reason": "本次本机取得有效字段；不代表持续生产可用；20条有效日期订阅，24小时内13条（主题筛选前）",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
+      "reason": "本次本机取得有效字段；不代表持续生产可用；20条有效日期订阅，24小时内15条（主题筛选前）",
       "count": 20
     },
     {
@@ -1775,9 +1775,9 @@
       "method": "rss",
       "url": "https://www.chuapp.com/feed",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
-      "reason": "本次本机取得有效字段；不代表持续生产可用；30条有效日期订阅，24小时内4条（主题筛选前）",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
+      "reason": "本次本机取得有效字段；不代表持续生产可用；30条有效日期订阅，24小时内1条（主题筛选前）",
       "count": 30
     },
     {
@@ -2127,8 +2127,8 @@
       "method": "web",
       "url": "https://store.steampowered.com/charts/mostplayed",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
       "reason": "本次本机取得有效字段；不代表持续生产可用",
       "count": 20
     },
@@ -2138,8 +2138,8 @@
       "method": "web",
       "url": "https://store.steampowered.com/charts/topselling/global",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
       "reason": "本次本机取得有效字段；不代表持续生产可用",
       "count": 20
     },
@@ -2149,9 +2149,9 @@
       "method": "web",
       "url": "https://store.steampowered.com/appreviews/570?json=1&language=all&filter=recent&num_per_page=1",
       "status": "failed",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
       "lastSuccessAt": "2026-10-22T05:36:56.750121Z",
-      "reason": "当期候选并集31款，明确查询参数汇总成功0款、失败31款；100条门槛通过0款；服务端汇总时间窗口未核实，不称近30天/完整历史；无已验证同口径fallback",
+      "reason": "当期候选并集32款，明确查询参数汇总成功0款、失败32款；100条门槛通过0款；服务端汇总时间窗口未核实，不称近30天/完整历史；无已验证同口径fallback",
       "count": 0
     },
     {
@@ -2589,8 +2589,8 @@
       "method": "web",
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2?appid=570&count=1&maxlength=200",
       "status": "ok",
-      "attemptedAt": "2026-12-30T07:29:50.060054Z",
-      "lastSuccessAt": "2026-12-30T07:29:50.060054Z",
+      "attemptedAt": "2026-12-31T07:33:47.495000Z",
+      "lastSuccessAt": "2026-12-31T07:33:47.495000Z",
       "reason": "仅入选游戏按需请求2次，2次JSON有效；另逐条核对appid/官方feed/发布时间，外部媒体不称公告",
       "count": 2
     },
